@@ -12,14 +12,23 @@
  * with claude-sonnet-5 (adaptive thinking) and returns it. Stateless —
  * the knowledge base and the conversation both live in the browser.
  *
- * Environment:
- *   ANTHROPIC_API_KEY   required
+ * Environment (set by solidago's modules/ask-lambda; read the body for the
+ * authoritative list):
+ *   ANTHROPIC_API_KEY_SSM_PATH  SSM SecureString holding the API key, read at
+ *                       run time. The key is not in the environment.
  *   ALLOWED_ORIGIN      comma-separated allow-list; default https://pondviewlane.com.
  *                       Two domains now share this one Lambda (pondviewlane.com and
  *                       essexcrossingatmontserrat.com), so the request Origin is
  *                       matched against the list and echoed back when it matches.
- *   DAILY_REQUEST_CAP   default 300 (per warm container; belt over the API
- *                       spend cap set in the Anthropic console)
+ *   CAP_TABLE           required. DynamoDB table holding the daily request
+ *                       count, shared by every container.
+ *   DAILY_REQUEST_CAP   default 300 a day across all containers (belt over
+ *                       the API spend cap set in the Anthropic console)
+ *   UPSTREAM_TIMEOUT_MS how long the model call may run before it is aborted;
+ *                       solidago sets it 10 s below the Lambda timeout.
+ *   TURNSTILE_ENABLED   "1" turns the Turnstile check on; off otherwise.
+ *   TURNSTILE_SECRET_SSM_PATH  SSM SecureString for the Turnstile secret,
+ *                       read only when the check is on.
  *
  * Logging: one structured `{"event":"ask_query",...}` JSON line per invocation
  * (both success and failure), no client IP/session/identity fields. See

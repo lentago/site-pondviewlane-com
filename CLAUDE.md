@@ -186,14 +186,16 @@ include `https://essexcrossingatmontserrat.com` is the solidago side
 `functions/ask/handler.mjs` emits one structured `{"event":"ask_query",...}`
 JSON line per invocation via `console.log`, on **both** the success and
 failure paths (`logAsk()`), so it's a single greppable event key in
-CloudWatch Logs (see delivery note below). Fields: `site` (`pondview` |
+CloudWatch Logs (see delivery note below). Fields: `ts`, `site` (`pondview` |
 `essexcrossing`), `question`, `outcome`, `latency_ms`, `model`,
 `input_tokens` / `output_tokens`, `answer_produced`, `grounded`,
 `upstream_status`, `error`. `outcome` is one of `success` | `upstream_error` |
 `rate_limited` | `rejected` | `timeout`. `timeout` is the model call aborted at
-`UPSTREAM_TIMEOUT_MS` (default 25000), set below the platform Lambda timeout so
-the line is written before the platform would kill the process; that response is
-a 504. The one-time
+`UPSTREAM_TIMEOUT_MS`, so the line is written before the platform would kill
+the process; that response is a 504. solidago sets the variable 10 s below the
+Lambda timeout (`modules/ask-lambda`: `(lambda_timeout - 10) * 1000`); for this
+site the Lambda timeout is 120 s, so the deployed value is 110000. The
+handler's own fallback, used only if the variable is unset, is 25000. The one-time
 `console.log('anthropic_error', ...)` line this replaced is folded into the
 structured event (`outcome: 'upstream_error'`) rather than kept alongside it,
 to maintain one log line per invocation — a second line for the same request
