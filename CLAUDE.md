@@ -190,9 +190,10 @@ CloudWatch Logs (see delivery note below). Fields: `site` (`pondview` |
 `essexcrossing`), `question`, `outcome`, `latency_ms`, `model`,
 `input_tokens` / `output_tokens`, `answer_produced`, `grounded`,
 `upstream_status`, `error`. `outcome` is one of `success` | `upstream_error` |
-`rate_limited` | `rejected`; `timeout` is reserved but not currently
-reachable — the platform Lambda timeout kills the process before any line can
-be written, so there's no code path to emit it from today. The one-time
+`rate_limited` | `rejected` | `timeout`. `timeout` is the model call aborted at
+`UPSTREAM_TIMEOUT_MS` (default 25000), set below the platform Lambda timeout so
+the line is written before the platform would kill the process; that response is
+a 504. The one-time
 `console.log('anthropic_error', ...)` line this replaced is folded into the
 structured event (`outcome: 'upstream_error'`) rather than kept alongside it,
 to maintain one log line per invocation — a second line for the same request
