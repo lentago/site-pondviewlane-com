@@ -4,6 +4,10 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+    # A release must be seven days old before a version update adopts it
+    # (lentago/.github#380). Security updates are not delayed.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 5
     # Groups collapse weekly churn to at most two PRs per ecosystem:
     # -routine (minor/patch) is reviewable on green checks;
@@ -24,6 +28,8 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 5
     # Same two-PR shape as actions above — see comment there. astro-stack is
     # declared first so it matches before -routine/-major: astro and its
@@ -57,6 +63,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 5
     # Same two-PR shape as actions above — see comment there.
     groups:
