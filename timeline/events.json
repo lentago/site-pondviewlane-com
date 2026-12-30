@@ -19,7 +19,7 @@
     "e": "permit",
     "cat": "prop",
     "t": "The land is divided into Lots A and B",
-    "x": "A recorded plan (Plan Book 435 Plan 76) separates the day-care lot, Lot A, from the 18-acre Lot B that later becomes the subdivision.",
+    "x": "A recorded plan (Plan Book 435 Plan 76) separates Lot A, 234 Essex Street, from the 18-acre Lot B that later becomes the subdivision.",
     "refs": [
       {
         "t": "plan",
@@ -47,7 +47,7 @@
     "e": "permit",
     "cat": "gov",
     "t": "Planning Board votes to approve the subdivision",
-    "x": "The Board's minutes record the hearing closed and the OSRD Plan and Definitive Subdivision Plan approved, each 8-0. The recorded decision gives October 21, 2014 as the date of the approval vote; the two records differ.",
+    "x": "The Board's minutes record the hearing closed and the OSRD Plan and Definitive Subdivision Plan approved, each 8-0. The recorded OSRD decision (p. 2) says the Board approved the OSRD Site Plan at its October 21, 2014 meeting; the two records differ.",
     "refs": [
       {
         "t": "minutes",
@@ -145,7 +145,7 @@
     "e": "dev",
     "cat": "gov",
     "t": "Subdivision accepted as complete",
-    "x": "The Planning Board accepts the as-built plans, releases the performance bond, and recommends that the City Council accept the roadway as a public street, each 8-0.",
+    "x": "The Planning Board accepts the as-built plans, releases the performance bond, and recommends that the City Council accept the roadway as a public street \"subject to resolution of utility easements\", each 8-0.",
     "refs": [
       {
         "t": "minutes",

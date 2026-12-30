@@ -911,7 +911,7 @@
         "label": "Southern Essex District Registry of Deeds — search Bk 35030 Pg 391",
         "url": "https://salemdeeds.com/"
       },
-      "notes": "Conveys the day-care lot beside the entrance to the lane, subject to matters of record. The buyer is the company named in the City's 2017 street-acceptance order.",
+      "notes": "Conveys Lot A on the 2012 plan (234 Essex Street), subject to matters of record. The buyer is the company named in the City's 2017 street-acceptance order.",
       "has_text": true
     },
     {
@@ -930,7 +930,7 @@
         "label": "City of Beverly public records archive (Laserfiche), entry 8160 — official 9/16/2014 Planning Board minutes; also available from the City on request",
         "url": "https://lfserver.beverlyma.gov/WebLink/DocView.aspx?id=8160&dbid=0&repo=BPL"
       },
-      "notes": "The Board discusses who will hold and maintain the open space. The developer's attorney says the association will keep the emergency access clear.",
+      "notes": "The Board discusses who will hold and maintain the open space. Atty. McGrail, for the developer, says the association will keep the emergency access clear.",
       "has_text": true
     },
     {
@@ -949,7 +949,7 @@
         "label": "City of Beverly public records archive (Laserfiche), entry 9423 — official 11/18/2014 Planning Board minutes; also available from the City on request",
         "url": "https://lfserver.beverlyma.gov/WebLink/DocView.aspx?id=9423&dbid=0&repo=BPL"
       },
-      "notes": "The hearing is closed and the OSRD Plan and Definitive Subdivision Plan are approved, each 8-0. The recorded decision (Bk 33792 Pg 502) gives October 21, 2014 as the date of the approval vote; the two records differ.",
+      "notes": "The hearing is closed and the OSRD Plan and Definitive Subdivision Plan are approved, each 8-0. The recorded OSRD decision (Bk 33792 Pg 502, p. 2) says the Board approved the OSRD Site Plan \"at the October 21, 2014 meeting\"; the two records differ.",
       "has_text": true
     },
     {
@@ -959,9 +959,9 @@
       "category": "regulatory",
       "file": "files/regulatory/concom-minutes-2015-03-31-excerpt.pdf",
       "ext": "pdf",
-      "pages": 1,
-      "size": 19287,
-      "sha256": "04708067fbac9c668a1b63e3dfca65f3aa7680994c2b03270a161b364b6efe69",
+      "pages": 2,
+      "size": 20618,
+      "sha256": "e335474e676cb3cf3a224347482d63d06304183833bcf6b0537f6c31bfd112c3",
       "status": "public-record",
       "recording": null,
       "verify": {
@@ -1006,7 +1006,7 @@
         "label": "City of Beverly public records archive (Laserfiche), entry 9298 — official 9/19/2017 Planning Board minutes; also available from the City on request",
         "url": "https://lfserver.beverlyma.gov/WebLink/DocView.aspx?id=9298&dbid=0&repo=BPL"
       },
-      "notes": "The as-built plans are accepted, the performance bond is released, and the Board recommends that the City Council accept the roadway as a public street, each 8-0.",
+      "notes": "The as-built plans are accepted, the performance bond is released, and the Board recommends that the City Council accept the roadway as a public street \"subject to resolution of utility easements\", each 8-0.",
       "has_text": true
     },
     {
