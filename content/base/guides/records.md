@@ -91,7 +91,7 @@ Engineering, 11 sheets ([in the library](/library/plans/subdivision-plan-book/))
 
 Because board changes only take effect when recorded, the registry holds
 the governance history — stamped registry images of every recorded
-instrument are in the library's **Trustee Instruments** section:
+trustee instrument are in the library's **Trustee Instruments** section:
 
 | Instrument | Book / Page | Recorded |
 |---|---|---|
