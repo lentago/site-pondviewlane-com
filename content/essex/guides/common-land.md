@@ -52,8 +52,8 @@ with considerably less throat-clearing.*
 
 ## Part the Second: How the Parcel Is Taxed
 
-The common parcel gets **no separate tax bill today**, but its value was
-moved, not erased — and here I recite
+The common parcel is assessed at **$0**, so it generates **no property tax
+of its own today** — and here I recite
 the ledger with the care owed to other people's money. The City of Beverly
 assessed 100 Pond View Lane (parcel 44-31) at **$75,600** as undeveloped land
 for FY2016 through FY2022 — a real cost, producing tax bills of roughly
@@ -61,12 +61,12 @@ for FY2016 through FY2022 — a real cost, producing tax bills of roughly
 fixed external expense. Beginning **FY2023** (assessment date January 1, 2022),
 the City's assessed value for the parcel dropped to **$0** — land, building,
 and total — and it has [stayed at $0 through FY2027](https://beverly.patriotproperties.com/g_previous.asp?AccountNumber=12074&Card=1).
-The assessor's [comment on the parcel](https://beverly.patriotproperties.com/g_comments.asp?AccountNumber=12074&Card=1)
-says why: "The value is assessed to each of the 16 homeowners on Pond View Ln.
-Each owns 6.25 percent interest." So the association is no longer billed for
-the parcel; by the assessor's account, its value sits in the sixteen homes'
-own assessments — a sum too
-well-bred to vanish, which has merely gone to live with the family. The full
+The assessor's [comment on the
+parcel](/library/plans/assessor-comment-100-pond-view/) gives the reason:
+"FY 2023 - This open space parcel assessed at zero dollars. The value is
+assessed to each of the 16 homeowners on Pond View Ln. Each owns 6.25 percent
+interest". I add not one word
+to that sentence, having none half so good. The full
 year-by-year figures are in the library's
 [assessment history](/library/plans/assessor-history-100-pond-view/) and the
 [FY2026 assessor card](/library/plans/assessor-card-100-pond-view-fy2026/).

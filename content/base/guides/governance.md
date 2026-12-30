@@ -49,14 +49,15 @@ instruments can be pulled independently from the
   p. 6](/library/founding/trust-declaration-2015/#page=6)).
 - **The recorded chain has a gap (as of December 30, 2026).** On file at the
   Registry, the most recent recorded change is a resignation recorded
-  [8/18/2026](https://salemdeeds.com/MASEARCHES/rec-bp-doc-disp-pg/43577/167) (Bk 43577 Pg 167). Before it came a resignation on
+  8/18/2026 (Bk 43577 Pg 167, at the
+  [Registry](https://salemdeeds.com/)). Before it came a resignation on
   [11/19/2021](/library/governance/trustee-resignation-16pv-2022/)
   (Bk 40504 Pg 495), and no **appointment** has been recorded since
   [12/6/2019](/library/governance/trustee-appointment-6pv-2020/). Read end to
-  end — five trustees appointed in 2018, four resignations, two
-  appointments — the chain documents **three sitting trustees, exactly the
-  quorum of 3**. Because the trust says an appointment "takes effect when
-  recorded," anyone chosen for either open seat isn't reflected in the
+  end — five trustees appointed in 2018, two appointments since, and four
+  resignations counting the one in 2026 — the chain documents **three sitting
+  trustees, exactly the quorum of 3**. Because the trust says an appointment
+  "takes effect when recorded," anyone chosen for either open seat isn't reflected in the
   recorded chain until the instrument is filed.
 - Trustees are liable only for their own "willful malfeasance and default"
   and are indemnified from trust property
@@ -77,13 +78,8 @@ The master covenant assigns the association, exclusively
 
 - **The subdivision's roadways, as the covenant was written** — the 2015 text
   assigns "the road ways in the subdivision, including Pond View Lane." The
-  lane itself, though, has since been **accepted as a public way**: City
-  Council Order #505, an Order of Taking adopted 9-0 on
-  [December 18, 2017](https://lfserver.beverlyma.gov/WebLink/DocView.aspx?id=9318&dbid=0&repo=BPL), took a permanent easement over it for that
-  purpose. The order left out "the street lights, site specific drainage
-  outfalls, and Bio-filtration tree pits that are the responsibility of Store
-  Master Funding XI, LLC and successors in title for 234 Essex Street." The
-  City maintains and plows the street and runs collection on it (it appears on the
+  lane itself, though, has since been **accepted as a public way**: the City
+  maintains and plows the street and runs collection on it (it appears on the
   [City's collection routes](https://www.beverlyma.gov/DocumentCenter/View/211/Collection-Schedule---By-Street-PDF),
   and the [MassDOT Road Inventory](https://gis.massdot.state.ma.us/roadinventory/)
   lists Pond View Lane as city-maintained). What stays the association's under
