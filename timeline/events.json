@@ -1,5 +1,33 @@
 [
   {
+    "d": "2008-11-20",
+    "dl": "Nov 20, 2008",
+    "e": "permit",
+    "cat": "storm",
+    "t": "Pond-outlet easement given to the City",
+    "x": "Walker Realty LLC, then the owner of the land, donates permanent and temporary easements at Kelleher Pond (1,502 sq ft; Bk 28159 Pg 126) so the City can lower the pond ahead of a significant rain event. The City is solely responsible for operating the outlet.",
+    "refs": [
+      {
+        "t": "easement",
+        "d": "founding/pond-outlet-easement-2008"
+      }
+    ]
+  },
+  {
+    "d": "2012-11-06",
+    "dl": "Nov 6, 2012",
+    "e": "permit",
+    "cat": "prop",
+    "t": "The land is divided into Lots A and B",
+    "x": "A recorded plan (Plan Book 435 Plan 76) separates the day-care lot, Lot A, from the 18-acre Lot B that later becomes the subdivision.",
+    "refs": [
+      {
+        "t": "plan",
+        "d": "plans/plan-of-land-lots-a-b-2012"
+      }
+    ]
+  },
+  {
     "d": "2014-11-04",
     "dl": "Nov 4, 2014",
     "e": "permit",
@@ -14,12 +42,30 @@
     ]
   },
   {
+    "d": "2014-11-18",
+    "dl": "Nov 18, 2014",
+    "e": "permit",
+    "cat": "gov",
+    "t": "Planning Board votes to approve the subdivision",
+    "x": "The Board's minutes record the hearing closed and the OSRD Plan and Definitive Subdivision Plan approved, each 8-0. The recorded decision gives October 21, 2014 as the date of the approval vote; the two records differ.",
+    "refs": [
+      {
+        "t": "minutes",
+        "d": "regulatory/planning-board-minutes-2014-11-18-excerpt"
+      },
+      {
+        "t": "recorded decision",
+        "d": "founding/planning-board-decision-2014"
+      }
+    ]
+  },
+  {
     "d": "2014-11-25",
     "dl": "Nov 25, 2014",
     "e": "permit",
     "cat": "gov",
     "t": "Planning Board OSRD Site Plan Decision",
-    "x": "Beverly Planning Board approves the Open Space Residential Design subdivision (Bk 33792 Pg 502), with the definitive-subdivision approval (Pg 499) and Special Permit #137-14 allowing a fee in lieu of on-site affordable units (Pg 507) — all recorded 1/12/2015. Plan by Hayes Engineering — Plan No. 73, Plan Book 446.",
+    "x": "The Beverly Planning Board's written decision approves the Open Space Residential Design subdivision (Bk 33792 Pg 502), with the definitive-subdivision approval (Pg 499) and Special Permit #137-14 allowing a fee in lieu of on-site affordable units (Pg 507) — all recorded 1/12/2015. Plan by Hayes Engineering — Plan No. 73, Plan Book 446.",
     "refs": [
       {
         "t": "OSRD decision",
@@ -36,6 +82,20 @@
       {
         "t": "the recorded plan",
         "d": "plans/subdivision-plan-book"
+      }
+    ]
+  },
+  {
+    "d": "2015-01-12",
+    "dl": "Jan 12, 2015",
+    "e": "permit",
+    "cat": "prop",
+    "t": "The developer buys the land",
+    "x": "Walker Realty LLC conveys Lot B to DUC Residential LLC for $780,000 (Bk 33792 Pg 509). The deed reserves access, utility and drainage easements for the abutting lot at 234 Essex Street.",
+    "refs": [
+      {
+        "t": "deed",
+        "d": "founding/deed-lot-b-2015"
       }
     ]
   },
@@ -80,6 +140,24 @@
     ]
   },
   {
+    "d": "2017-09-19",
+    "dl": "Sep 19, 2017",
+    "e": "dev",
+    "cat": "gov",
+    "t": "Subdivision accepted as complete",
+    "x": "The Planning Board accepts the as-built plans, releases the performance bond, and recommends that the City Council accept the roadway as a public street, each 8-0.",
+    "refs": [
+      {
+        "t": "minutes",
+        "d": "regulatory/planning-board-minutes-2017-09-19-excerpt"
+      },
+      {
+        "t": "2015 surety reduction",
+        "d": "regulatory/planning-board-minutes-2015-09-15-excerpt"
+      }
+    ]
+  },
+  {
     "d": "2017-10-10",
     "dl": "Oct 10, 2017",
     "e": "dev",
@@ -94,6 +172,20 @@
       {
         "t": "the O&M plan it enforces",
         "d": "regulatory/stormwater-om-plan"
+      }
+    ]
+  },
+  {
+    "d": "2017-12-18",
+    "dl": "Dec 18, 2017",
+    "e": "dev",
+    "cat": "gov",
+    "t": "Pond View Lane accepted as a public way",
+    "x": "The City Council adopts Order #505, 9-0: an Order of Taking giving the City a permanent and perpetual easement over Pond View Lane as a public way. The order excludes \"the street lights, site specific drainage outfalls, and Bio-filtration tree pits that are the responsibility of Store Master Funding XI, LLC and successors in title for 234 Essex Street.\"",
+    "refs": [
+      {
+        "t": "minutes",
+        "d": "regulatory/city-council-minutes-2017-12-18-excerpt"
       }
     ]
   },
