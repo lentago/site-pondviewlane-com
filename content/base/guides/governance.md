@@ -49,8 +49,8 @@ instruments can be pulled independently from the
   p. 6](/library/founding/trust-declaration-2015/#page=6)).
 - **The recorded chain has a gap (as of December 30, 2026).** On file at the
   Registry, the most recent recorded change is a resignation recorded
-  8/18/2026 (Bk 43577 Pg 167, at the
-  [Registry](https://salemdeeds.com/)). Before it came a resignation on
+  [8/18/2026](/library/governance/trustee-resignation-2026/)
+  (Bk 43577 Pg 167). Before it came a resignation on
   [11/19/2021](/library/governance/trustee-resignation-16pv-2022/)
   (Bk 40504 Pg 495), and no **appointment** has been recorded since
   [12/6/2019](/library/governance/trustee-appointment-6pv-2020/). Read end to

@@ -108,8 +108,8 @@ whatever width your window happens to be, and the comparison shames me.
 ## Part the Fourth: The Trustee Paper Trail
 
 Because board changes only take effect when recorded, the registry holds
-the governance history — stamped registry images of all but
-the latest instrument are in the library's **Trustee Instruments** section:
+the governance history — stamped registry images of every recorded
+trustee instrument are in the library's **Trustee Instruments** section:
 
 | Instrument | Book / Page | Recorded |
 |---|---|---|
@@ -121,7 +121,7 @@ the latest instrument are in the library's **Trustee Instruments** section:
 | Trustee resignation | 37933 / 005 | 10/15/2019 |
 | Successor-trustee appointment | 38092 / 423 | 12/6/2019 |
 | Trustee resignation | 40504 / 495 | 11/19/2021 |
-| Trustee resignation (not yet in the library) | 43577 / 167 | 8/18/2026 |
+| Trustee resignation | 43577 / 167 | 8/18/2026 |
 
 ## Part the Fifth: The Lot ↔ Street-Number Crosswalk
 
