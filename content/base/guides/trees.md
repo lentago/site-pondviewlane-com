@@ -142,8 +142,8 @@ Per the [minutes of the hearing](/library/regulatory/concom-minutes-2026-07-28-e
    required. The conditions carry the substance: **nine native
    replacement trees**, approved by the Conservation Agent, that must
    **survive two growing seasons**, with **photo documentation sent to the
-   Agent at the end of the second**. Stumps are cut flush and stay in the
-   ground
+   Agent at the end of the second**. The trees must be cut flush to
+   grade, and removing or grinding the roots or stumps is prohibited
    ([signed determination, p. 9](/library/regulatory/concom-determination-2026-07-29/#page=9)).
 3. **A trustee presented the request.** The City's agenda lists it under the
    association's name — common-land removal taken to the Commission first, not
