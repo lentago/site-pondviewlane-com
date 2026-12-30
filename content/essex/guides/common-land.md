@@ -62,7 +62,7 @@ fixed external expense. Beginning **FY2023** (assessment date January 1, 2022),
 the City's assessed value for the parcel dropped to **$0** — land, building,
 and total — and it has [stayed at $0 through FY2027](https://beverly.patriotproperties.com/g_previous.asp?AccountNumber=12074&Card=1).
 The assessor's [comment on the
-parcel](/library/plans/assessor-comment-100-pond-view/) gives the reason:
+parcel](/library/plans/assessor-comment-100-pond-view/) reads:
 "FY 2023 - This open space parcel assessed at zero dollars. The value is
 assessed to each of the 16 homeowners on Pond View Ln. Each owns 6.25 percent
 interest". I add not one word

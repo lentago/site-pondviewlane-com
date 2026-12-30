@@ -153,8 +153,8 @@ any deed, plan, or Order:
 The City's assessor card for the common parcel is
 [in the library](/library/plans/assessor-card-100-pond-view/), along with
 the [FY2026 card](/library/plans/assessor-card-100-pond-view-fy2026/)
-(assessed at $0; the
-[assessor's comment](/library/plans/assessor-comment-100-pond-view/) gives the reason) and the parcel's full
+(assessed at $0; see the
+[assessor's comment](/library/plans/assessor-comment-100-pond-view/)) and the parcel's full
 [assessment history](/library/plans/assessor-history-100-pond-view/) —
 valued at $75,600 through FY2022, $0 every year since FY2023
 ([still $0 for FY2027](https://beverly.patriotproperties.com/g_previous.asp?AccountNumber=12074&Card=1)). All three are
