@@ -165,12 +165,12 @@ whose account I follow the way a footman follows a duchess:
    as described — all removal work staged **from the paved surface of the
    cul-de-sac** — will not alter the protected areas themselves, so no full
    Notice of Intent is required. The conditions carry the substance, as
-   conditions are wont to do: **nine replacement
-   trees**, the species to be worked out with Commission staff, and **photo
-   documentation submitted at the end of a two-year survival period**. (The
-   signed determination in the
-   [Conservation Commission's](https://www.beverlyma.gov/410/Conservation-Commission)
-   file is the controlling text of the conditions.)
+   conditions are wont to do: **nine native
+   replacement trees**, approved by the Conservation Agent, that must
+   **survive two growing seasons**, with **photo documentation sent to the
+   Agent at the end of the second**. Stumps are cut flush and stay in the
+   ground
+   ([signed determination, p. 9](/library/regulatory/concom-determination-2026-07-29/#page=9)).
 3. **A trustee presented the request.** The City's agenda lists it under the
    association's name — common-land removal taken to the Commission first, not
    done by an owner with a saw.

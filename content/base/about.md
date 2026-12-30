@@ -24,7 +24,7 @@ wetlands filings, statutes, and published case law. The
 the page.
 
 **Nothing here asks to be taken on trust.** Every document in the library
-names the portal it came from and links to it — the "Verify at source" row on
+names the portal or office it came from and links to it — the "Verify at source" row on
 each document page — and every map or screenshot on the site names the viewer
 it was captured from. These are the sources:
 
@@ -48,9 +48,9 @@ What it deliberately does **not** publish:
   association's own business, communicated to owners directly.
 - **Residents' names.** No resident is named anywhere in the site's prose —
   not even in describing board history; trustee changes are described by
-  the recorded instruments alone. (The recorded instruments in the library
+  the recorded instruments alone. (The recorded instruments and City filings in the library
   do carry the names they were recorded with — they are public documents,
-  available from the registry to anyone.)
+  available from the registry or the City to anyone.)
 - **Per-home records** — individual deeds, sales, and assessments stay in
   the public databases where they live; this site publishes only the
   neighborhood-level and common-parcel records.

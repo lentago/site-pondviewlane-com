@@ -127,8 +127,9 @@ The parcel is common land, not an extension of any backyard:
   ([11/26/2024 minutes](https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_11262024-2054))
   and resolved it in 2025 only after an after-the-fact filing — leaving
   standing conditions that **no further alteration of areas under Commission
-  jurisdiction** may occur on the parcel
-  ([7/1/2025 minutes](https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_07012025-2365)).
+  jurisdiction** may occur on the parcel without review and permits
+  ([7/1/2025 minutes](https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_07012025-2365)
+  · [signed determination, p. 9](/library/regulatory/concom-determination-2025-07-02/#page=9)).
 - **No dumping** — leaves, grass clippings, yard waste, or debris. The
   trust's own Article XII makes the offender **"financially and criminally
   responsible,"** including restoration and attorney costs
