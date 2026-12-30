@@ -78,7 +78,12 @@ The master covenant assigns the association, exclusively
 
 - **The subdivision's roadways, as the covenant was written** — the 2015 text
   assigns "the road ways in the subdivision, including Pond View Lane." The
-  lane itself, though, has since been **accepted as a public way**: the City
+  lane itself, though, has since been **accepted as a public way**: City
+  Council [Order #505](/library/regulatory/city-council-minutes-2017-12-18-excerpt/), an Order of Taking adopted
+  9-0 on December 18, 2017, took a permanent and perpetual easement over it for
+  that purpose. The order excluded "the street lights, site specific drainage
+  outfalls, and Bio-filtration tree pits that are the responsibility of Store
+  Master Funding XI, LLC and successors in title for 234 Essex Street." The City
   maintains and plows the street and runs collection on it (it appears on the
   [City's collection routes](https://www.beverlyma.gov/DocumentCenter/View/211/Collection-Schedule---By-Street-PDF),
   and the [MassDOT Road Inventory](https://gis.massdot.state.ma.us/roadinventory/)

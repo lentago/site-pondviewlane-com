@@ -799,6 +799,234 @@
       },
       "notes": "The signed determination from the 7/28/2026 vote: Negative 3 with six special conditions (p. 9), including nine native replacement trees approved by the Conservation Agent.",
       "has_text": true
+    },
+    {
+      "id": "order-of-conditions-2008-dep-5-985",
+      "title": "Amended Order of Conditions — MassDEP #5-985, 232–234 Essex Street (2008)",
+      "date": "2008-09-30",
+      "category": "regulatory",
+      "file": "files/regulatory/order-of-conditions-2008-dep-5-985.pdf",
+      "ext": "pdf",
+      "pages": 22,
+      "size": 908947,
+      "sha256": "11112f36c6759860a3353574ea5d6c105a2bb48c6973ed369814eb3deaffe6c3",
+      "status": "public-record",
+      "recording": "Bk 28112 Pg 217 (rec. 10/24/2008)",
+      "verify": {
+        "label": "Southern Essex District Registry of Deeds — search Bk 28112 Pg 217",
+        "url": "https://salemdeeds.com/"
+      },
+      "notes": "The wetlands permit for the day-care project at 232–234 Essex Street, issued to Walker Realty LLC before the land was divided. It is a separate file from the subdivision's own Order (#5-1127). Perpetual conditions 38–41 are on p. 22.",
+      "has_text": true
+    },
+    {
+      "id": "certificate-of-compliance-2014-dep-5-985",
+      "title": "Certificate of Compliance — MassDEP #5-985, 232–234 Essex Street (2014)",
+      "date": "2014-04-01",
+      "category": "regulatory",
+      "file": "files/regulatory/certificate-of-compliance-2014-dep-5-985.pdf",
+      "ext": "pdf",
+      "pages": 5,
+      "size": 138757,
+      "sha256": "83f82446f76dcd13076ea8e698cb297b873a98de9be4e402d9ae1ad6d9058730",
+      "status": "public-record",
+      "recording": "Bk 33225 Pg 264 (rec. 4/18/2014)",
+      "verify": {
+        "label": "Southern Essex District Registry of Deeds — search Bk 33225 Pg 264",
+        "url": "https://salemdeeds.com/"
+      },
+      "notes": "Closes the 2008 Amended Order for the day-care project (#5-985), with on-going conditions on pp. 4–5. It is a separate file from the subdivision's own certificate (#5-1127).",
+      "has_text": true
+    },
+    {
+      "id": "pond-outlet-easement-2008",
+      "title": "Donation of Easement — Kelleher Pond outlet, to the City of Beverly (2008)",
+      "date": "2008-10-21",
+      "category": "founding",
+      "file": "files/founding/pond-outlet-easement-2008.pdf",
+      "ext": "pdf",
+      "pages": 3,
+      "size": 78113,
+      "sha256": "624cd23e0cab0121a1f5383e50a31fe0c25c6ca14ef8bf04b423c7fefab2699c",
+      "status": "public-record",
+      "recording": "Bk 28159 Pg 126 (rec. 11/20/2008)",
+      "verify": {
+        "label": "Southern Essex District Registry of Deeds — search Bk 28159 Pg 126",
+        "url": "https://salemdeeds.com/"
+      },
+      "notes": "Permanent and temporary easements, 1,502 square feet, for the City's North Beverly Drainage Improvement Project. The City is \"solely responsible for the proper operation of the Pond Outlet.\"",
+      "has_text": true
+    },
+    {
+      "id": "plan-of-land-lots-a-b-2012",
+      "title": "Plan of Land in Beverly — Lots A and B, 232 Essex Street (2012)",
+      "date": "2012-09-07",
+      "category": "plans",
+      "file": "files/plans/plan-of-land-lots-a-b-2012.pdf",
+      "ext": "pdf",
+      "pages": 1,
+      "size": 272059,
+      "sha256": "12b73bb9c9eae931644605a7bd8231056c25bf14d44a8af31de42e4d9a410c52",
+      "status": "public-record",
+      "recording": "Plan Book 435 Plan 76 (rec. 11/6/2012)",
+      "verify": {
+        "label": "Southern Essex District Registry of Deeds — search Plan Book 435 Plan 76",
+        "url": "https://salemdeeds.com/"
+      },
+      "notes": "One sheet, 1\" = 60'. Divides Lot A (122,857± sq ft) from Lot B (790,770± sq ft, 18.1536± acres), the land later subdivided as Pond View Lane, and draws the 55-foot-wide access and utility easement.",
+      "has_text": true
+    },
+    {
+      "id": "deed-lot-b-2015",
+      "title": "Deed of Lot B — Walker Realty to DUC Residential, reserving access and drainage easements (2015)",
+      "date": "2015-01-08",
+      "category": "founding",
+      "file": "files/founding/deed-lot-b-2015.pdf",
+      "ext": "pdf",
+      "pages": 3,
+      "size": 362169,
+      "sha256": "94ed02989cc4779ed3fadbb0600b9531c9411cceb40212a7e03bdf28404e7223",
+      "status": "public-record",
+      "recording": "Bk 33792 Pg 509 (rec. 1/12/2015)",
+      "verify": {
+        "label": "Southern Essex District Registry of Deeds — search Bk 33792 Pg 509",
+        "url": "https://salemdeeds.com/"
+      },
+      "notes": "The developer's deed to the land that became the subdivision. P. 1 reserves a 55-foot access and utility easement, and p. 2 a drainage easement, both for the abutting lot at 234 Essex Street.",
+      "has_text": true
+    },
+    {
+      "id": "deed-lot-a-2016",
+      "title": "Deed of Lot A — Walker Realty to Store Master Funding XI (2016)",
+      "date": "2016-05-31",
+      "category": "founding",
+      "file": "files/founding/deed-lot-a-2016.pdf",
+      "ext": "pdf",
+      "pages": 3,
+      "size": 108216,
+      "sha256": "271045dc8553432e2591613af6617e484ca357895737bfafcbc697b4abff5805",
+      "status": "public-record",
+      "recording": "Bk 35030 Pg 391 (rec. 6/24/2016)",
+      "verify": {
+        "label": "Southern Essex District Registry of Deeds — search Bk 35030 Pg 391",
+        "url": "https://salemdeeds.com/"
+      },
+      "notes": "Conveys Lot A on the 2012 plan (234 Essex Street), subject to matters of record. The buyer is the company named in the City's 2017 street-acceptance order.",
+      "has_text": true
+    },
+    {
+      "id": "planning-board-minutes-2014-09-16-excerpt",
+      "title": "Planning Board minutes (excerpt) — the open space and the association's duties (9/16/2014)",
+      "date": "2014-09-16",
+      "category": "regulatory",
+      "file": "files/regulatory/planning-board-minutes-2014-09-16-excerpt.pdf",
+      "ext": "pdf",
+      "pages": 1,
+      "size": 17710,
+      "sha256": "4e5634da1071678f5e388a9e2816eed8465c3f35e212b1d681ae94993f37feff",
+      "status": "public-record",
+      "recording": null,
+      "verify": {
+        "label": "City of Beverly public records archive (Laserfiche), entry 8160 — official 9/16/2014 Planning Board minutes; also available from the City on request",
+        "url": "https://lfserver.beverlyma.gov/WebLink/DocView.aspx?id=8160&dbid=0&repo=BPL"
+      },
+      "notes": "The Board discusses who will hold and maintain the open space. Atty. McGrail, for the developer, says the association will keep the emergency access clear.",
+      "has_text": true
+    },
+    {
+      "id": "planning-board-minutes-2014-11-18-excerpt",
+      "title": "Planning Board minutes (excerpt) — the votes approving the subdivision (11/18/2014)",
+      "date": "2014-11-18",
+      "category": "regulatory",
+      "file": "files/regulatory/planning-board-minutes-2014-11-18-excerpt.pdf",
+      "ext": "pdf",
+      "pages": 1,
+      "size": 17899,
+      "sha256": "4a2b401ea654967611890750c1923cc2edc767a85ed7337b03c89873c53bffa7",
+      "status": "public-record",
+      "recording": null,
+      "verify": {
+        "label": "City of Beverly public records archive (Laserfiche), entry 9423 — official 11/18/2014 Planning Board minutes; also available from the City on request",
+        "url": "https://lfserver.beverlyma.gov/WebLink/DocView.aspx?id=9423&dbid=0&repo=BPL"
+      },
+      "notes": "The hearing is closed and the OSRD Plan and Definitive Subdivision Plan are approved, each 8-0. The recorded OSRD decision (Bk 33792 Pg 502, p. 2) says the Board approved the OSRD Site Plan \"at the October 21, 2014 meeting\"; the two records differ.",
+      "has_text": true
+    },
+    {
+      "id": "concom-minutes-2015-03-31-excerpt",
+      "title": "Conservation Commission minutes (excerpt) — an earlier permit closed, and the Kelleher Pond work (3/31/2015)",
+      "date": "2015-03-31",
+      "category": "regulatory",
+      "file": "files/regulatory/concom-minutes-2015-03-31-excerpt.pdf",
+      "ext": "pdf",
+      "pages": 2,
+      "size": 20618,
+      "sha256": "e335474e676cb3cf3a224347482d63d06304183833bcf6b0537f6c31bfd112c3",
+      "status": "public-record",
+      "recording": null,
+      "verify": {
+        "label": "City of Beverly public records archive (Laserfiche), entry 8765 — official 3/31/2015 Conservation Commission minutes; also available from the City on request",
+        "url": "https://lfserver.beverlyma.gov/WebLink/DocView.aspx?id=8765&dbid=0&repo=BPL"
+      },
+      "notes": "Closes MassDEP #5-1112, the Order for the conventional plan that was never built, and allows the developer's trail and pond-access work before the land went to the City.",
+      "has_text": true
+    },
+    {
+      "id": "planning-board-minutes-2015-09-15-excerpt",
+      "title": "Planning Board minutes (excerpt) — the construction surety reduced (9/15/2015)",
+      "date": "2015-09-15",
+      "category": "regulatory",
+      "file": "files/regulatory/planning-board-minutes-2015-09-15-excerpt.pdf",
+      "ext": "pdf",
+      "pages": 1,
+      "size": 18095,
+      "sha256": "b2c8ba68ef022db0d72230c7de2c4ea7fc4dbfe8afd1aafcf63d0aa5bc90602c",
+      "status": "public-record",
+      "recording": null,
+      "verify": {
+        "label": "City of Beverly public records archive (Laserfiche), entry 8699 — official 9/15/2015 Planning Board minutes; also available from the City on request",
+        "url": "https://lfserver.beverlyma.gov/WebLink/DocView.aspx?id=8699&dbid=0&repo=BPL"
+      },
+      "notes": "The surety for finishing the subdivision is reduced from $293,998.67 to $193,522.07, 8-0.",
+      "has_text": true
+    },
+    {
+      "id": "planning-board-minutes-2017-09-19-excerpt",
+      "title": "Planning Board minutes (excerpt) — completion accepted and the street recommended (9/19/2017)",
+      "date": "2017-09-19",
+      "category": "regulatory",
+      "file": "files/regulatory/planning-board-minutes-2017-09-19-excerpt.pdf",
+      "ext": "pdf",
+      "pages": 1,
+      "size": 17603,
+      "sha256": "9d4ffe640080c9df1ad1dbcedbb61e34e5c2b88c4122c5d72802605603daf733",
+      "status": "public-record",
+      "recording": null,
+      "verify": {
+        "label": "City of Beverly public records archive (Laserfiche), entry 9298 — official 9/19/2017 Planning Board minutes; also available from the City on request",
+        "url": "https://lfserver.beverlyma.gov/WebLink/DocView.aspx?id=9298&dbid=0&repo=BPL"
+      },
+      "notes": "The as-built plans are accepted, the performance bond is released, and the Board recommends that the City Council accept the roadway as a public street \"subject to resolution of utility easements\", each 8-0.",
+      "has_text": true
+    },
+    {
+      "id": "city-council-minutes-2017-12-18-excerpt",
+      "title": "City Council minutes (excerpt) — Order #505, street acceptance of Pond View Lane (12/18/2017)",
+      "date": "2017-12-18",
+      "category": "regulatory",
+      "file": "files/regulatory/city-council-minutes-2017-12-18-excerpt.pdf",
+      "ext": "pdf",
+      "pages": 2,
+      "size": 20510,
+      "sha256": "ffb73aeb984e547867775c25f868040651a02bfd41c062b6ebef51bb29386011",
+      "status": "public-record",
+      "recording": null,
+      "verify": {
+        "label": "City of Beverly public records archive (Laserfiche), entry 9318 — official 12/18/2017 City Council minutes; also available from the City on request",
+        "url": "https://lfserver.beverlyma.gov/WebLink/DocView.aspx?id=9318&dbid=0&repo=BPL"
+      },
+      "notes": "Order #505, adopted 9-0: an Order of Taking for a permanent and perpetual easement over Pond View Lane as a public way, with its exclusions. Exhibit A and the acceptance plan are not part of the minutes.",
+      "has_text": true
     }
   ]
 }

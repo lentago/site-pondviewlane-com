@@ -47,6 +47,18 @@ fellowship:
   level spreader** near Kelleher Pond.
 - The roadway **catch basins** feeding the system.
 
+**The abutting lot has a drainage right here too**, and I should be mortified
+to have left a neighbor unannounced. The
+[2015 deed](/library/founding/deed-lot-b-2015/#page=2) of the land that became the
+subdivision, "Lot B" (Bk 33792 Pg 509), reserved for 234 Essex Street a
+perpetual, non-exclusive easement "to continue to use, inspect, maintain,
+repair, replace and operate the existing storm water drainage system located on
+Lot B," built for that lot's own improvements, to manage its runoff into the
+pond. The holder of the easement indemnifies the owner of Lot B for losses
+arising from that use, except those caused by the Lot B owner's own negligence
+or willful behavior. The deed does not say where on
+Lot B the structures are.
+
 ## Part the Third: The Inspection Clock
 
 The O&M plan sets a demanding, specific cadence
