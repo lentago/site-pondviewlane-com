@@ -48,7 +48,7 @@ every one — and the guides cite them at the page, for a claim without a
 citation is a page putting on airs.
 
 **And nothing here asks to be taken on my word**, which would be a poor
-security. Every document in the library names the portal it came from and
+security. Every document in the library names the portal or office it came from and
 links to it — the "Verify at source" row upon each document page — and every
 map or screenshot names the viewer it was captured from. These are the houses
 I sent to:
@@ -78,9 +78,9 @@ my full height, which is one viewport:
   my station does not read the household's letters, much less publish them.
 - **Residents' names.** No resident is named anywhere in the site's prose —
   not even in describing board history; trustee changes are described by the
-  recorded instruments alone. (The recorded instruments in the library do
+  recorded instruments alone. (The recorded instruments and City filings in the library do
   carry the names they were recorded with — they are public documents,
-  available from the registry to anyone. They may name names; they have book
+  available from the registry or the City to anyone. They may name names; they have book
   and page numbers, and with such rank come privileges I do not enjoy and do
   not covet.)
 - **Per-home records** — individual deeds, sales, and assessments stay in the

@@ -742,6 +742,44 @@
       },
       "notes": "Excerpt of agenda item 6(a), p. 9 of the official 7/28/2026 minutes (beverlyma.gov Agenda Center _07282026-2852): the HOA's RDA to remove nine dead pine trees on the common parcel is approved as a Negative 3 Determination of Applicability with conditions, 4-0 — nine replacement trees, species to be worked out with Commission staff (the minutes' sentence 'These are all white pines' does not say whether it means the dead trees or the replacements), photo documentation at the end of a two-year survival period, and all removal work from the paved cul-de-sac surface; the Conservation Agent states he visited the site and believes the trees are dead. Resident name redacted (a trustee presented for the association); the unrelated agenda item sharing the page is removed.",
       "has_text": true
+    },
+    {
+      "id": "concom-determination-2025-07-02",
+      "title": "Determination of Applicability — after-the-fact walls and patio, 100 Pond View Lane (issued 7/2/2025)",
+      "date": "2025-07-02",
+      "category": "regulatory",
+      "file": "files/regulatory/concom-determination-2025-07-02.pdf",
+      "ext": "pdf",
+      "pages": 9,
+      "size": 546945,
+      "sha256": "1d66f72e985f201a6c760fd6e0fb843f3fee1d716d11be7c577b5fa74d032bbf",
+      "status": "public-record",
+      "recording": null,
+      "verify": {
+        "label": "City of Beverly Conservation Commission — held in the Commission's file, available on request (not posted online)",
+        "url": "https://www.beverlyma.gov/410/Conservation-Commission"
+      },
+      "notes": "The signed determination from the 7/1/2025 vote: Negative 3 with two special conditions (p. 9). Condition 1, no additional alterations without review and permits, survives in perpetuity.",
+      "has_text": true
+    },
+    {
+      "id": "concom-determination-2026-07-29",
+      "title": "Determination of Applicability — removal of nine pine trees, 100 Pond View Lane (issued 7/29/2026)",
+      "date": "2026-07-29",
+      "category": "regulatory",
+      "file": "files/regulatory/concom-determination-2026-07-29.pdf",
+      "ext": "pdf",
+      "pages": 9,
+      "size": 458616,
+      "sha256": "27740cb525925939150164c30e1ebc762306090fd99888d73ff9ee663f4724f9",
+      "status": "public-record",
+      "recording": null,
+      "verify": {
+        "label": "City of Beverly Conservation Commission — held in the Commission's file, available on request (not posted online)",
+        "url": "https://www.beverlyma.gov/410/Conservation-Commission"
+      },
+      "notes": "The signed determination from the 7/28/2026 vote: Negative 3 with six special conditions (p. 9), including nine native replacement trees approved by the Conservation Agent.",
+      "has_text": true
     }
   ]
 }

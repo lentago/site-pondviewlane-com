@@ -53,6 +53,9 @@ CORS value) is issue `lentago/solidago#137`.
   `verify: {label, url}`** — the public portal a reader can pull the same
   record from independently (Registry, assessor, Agenda Center, MassGIS,
   ePLACE); it renders as the **"Verify at source"** row on the document page.
+  A record the City would release to anyone on request (M.G.L. c. 66 § 10)
+  qualifies even if it isn't posted online; its `verify` label names the office
+  that holds it and says it is available on request.
   A record nobody can check independently doesn't belong in the library. Use a
   deep link where the portal has stable ones (Agenda Center file IDs, the
   assessor account) and the portal root where it doesn't — salemdeeds.com is
