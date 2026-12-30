@@ -421,6 +421,25 @@
       "has_text": false
     },
     {
+      "id": "trustee-resignation-2026",
+      "title": "Resignation of Trustee (2026)",
+      "date": "2026-08-18",
+      "category": "governance",
+      "file": "files/governance/trustee-resignation-2026.pdf",
+      "ext": "pdf",
+      "pages": 1,
+      "size": 34758,
+      "sha256": "88cdbb0186520248c2d0052e4db9ea93bd1a5c25746eb52b9eea7c437d8a321a",
+      "status": "public-record",
+      "recording": "Bk 43577 Pg 167 (rec. 8/18/2026)",
+      "verify": {
+        "label": "Southern Essex District Registry of Deeds — search Bk 43577 Pg 167",
+        "url": "https://salemdeeds.com/"
+      },
+      "notes": "Stamped registry image. Signed 8/12/2026, acknowledged 8/17/2026, recorded 8/18/2026.",
+      "has_text": false
+    },
+    {
       "id": "subdivision-plan-book",
       "title": "OSRD & Definitive Subdivision Plan (11 sheets)",
       "date": "2014-11-25",
