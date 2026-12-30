@@ -47,17 +47,18 @@ instruments can be pulled independently from the
   paper trail of the board's recorded changes — appointments and
   resignations are registry documents ([Trust,
   p. 6](/library/founding/trust-declaration-2015/#page=6)).
-- **The recorded chain has a gap (as of 2026).** Every board change through
-  2021 is on file, but the trail ends there: the most recent recorded change
-  is a resignation on
+- **The recorded chain has a gap (as of December 30, 2026).** On file at the
+  Registry, the most recent recorded change is a resignation recorded
+  8/18/2026 (Bk 43577 Pg 167, at the
+  [Registry](https://salemdeeds.com/)). Before it came a resignation on
   [11/19/2021](/library/governance/trustee-resignation-16pv-2022/)
   (Bk 40504 Pg 495), and no **appointment** has been recorded since
-  [12/6/2019](/library/governance/trustee-appointment-6pv-2020/). The 2022
-  appointment that filled the seat vacated in 2021 does not appear at the
-  Registry, so the public record currently documents **four of the five
-  sitting trustees**. Because the trust says an appointment "takes effect when
-  recorded," that seat's current trustee isn't reflected in the recorded chain
-  until the instrument is filed.
+  [12/6/2019](/library/governance/trustee-appointment-6pv-2020/). Read end to
+  end — five trustees appointed in 2018, two appointments since, and four
+  resignations counting the one in 2026 — the chain documents **three sitting
+  trustees, exactly the quorum of 3**. Because the trust says an appointment
+  "takes effect when recorded," anyone chosen for either open seat isn't reflected in the
+  recorded chain until the instrument is filed.
 - Trustees are liable only for their own "willful malfeasance and default"
   and are indemnified from trust property
   ([Trust, p. 6](/library/founding/trust-declaration-2015/#page=6)).

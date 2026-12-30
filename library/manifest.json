@@ -497,6 +497,25 @@
       "has_text": true
     },
     {
+      "id": "assessor-comment-100-pond-view",
+      "title": "Beverly Assessor — comment on the $0 assessment, 100 Pond View Lane (transcription, December 2026)",
+      "date": "2026-12-30",
+      "category": "plans",
+      "file": "files/plans/assessor-comment-100-pond-view.pdf",
+      "ext": "pdf",
+      "pages": 1,
+      "size": 17865,
+      "sha256": "a61624062dc05075bf8f5a4e8799c6932bc9585cb579b797c0a7df1cacca7c04",
+      "status": "public-record",
+      "recording": "Parcel 44-31",
+      "verify": {
+        "label": "City of Beverly Assessor (Patriot Properties) — Comments page, account 12074",
+        "url": "https://beverly.patriotproperties.com/g_comments.asp?AccountNumber=12074&Card=1"
+      },
+      "notes": "Transcription (2026-12-30) of the Patriot 'Comments' page for account 12074, with the 'Previous assessments' rows for FY2021–FY2027. The comment records that from FY2023 the open space parcel is assessed at zero dollars and the value is assessed to each of the 16 homeowners, each with a 6.25 percent interest.",
+      "has_text": true
+    },
+    {
       "id": "assessor-history-100-pond-view",
       "title": "Beverly Assessor — assessment history, 100 Pond View Lane (FY1999–FY2026)",
       "date": "2026-07-17",
@@ -512,7 +531,7 @@
         "label": "City of Beverly Assessor (Patriot Properties) — parcel 44-31, account 12074",
         "url": "https://beverly.patriotproperties.com/summary.asp?AccountNumber=12074"
       },
-      "notes": "Verbatim capture (2026-07-17) of the Patriot 'Previous Assessments' page for account 12074. Documents the common parcel valued at $75,600 (class 132, Undev. Land) FY2016–FY2022 — the basis of the ~$700–$1,000/yr tax bills the association paid — then $0 from FY2023 (assessment date 1/1/2022) through FY2026. The database does not state the mechanism of the FY2023 zeroing (revaluation vs. abatement vs. exemption). Pre-FY2016 rows show the parcel's pre-subdivision life (Dev. Land FY2010–15; Comm. Whs. FY1999–2009).",
+      "notes": "Verbatim capture (2026-07-17) of the Patriot 'Previous Assessments' page for account 12074. Documents the common parcel valued at $75,600 (class 132, Undev. Land) FY2016–FY2022 — the basis of the ~$700–$1,000/yr tax bills the association paid — then $0 from FY2023 (assessment date 1/1/2022) through FY2026. The assessor's separate comment on the parcel says the value is assessed to each of the 16 homeowners instead, at 6.25 percent interest each. Pre-FY2016 rows show the parcel's pre-subdivision life (Dev. Land FY2010–15; Comm. Whs. FY1999–2009).",
       "has_text": true
     },
     {
@@ -721,7 +740,7 @@
         "label": "City of Beverly Agenda Center — official 7/28/2026 Conservation Commission minutes (PDF)",
         "url": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_07282026-2852"
       },
-      "notes": "Excerpt of agenda item 6(a), p. 9 of the official 7/28/2026 minutes (beverlyma.gov Agenda Center _07282026-2852): the HOA's RDA to remove nine dead pine trees on the common parcel is approved as a Negative 3 Determination of Applicability with conditions, 4-0 — nine replacement trees (all white pines, species to be finalized with Commission staff), photo documentation at the end of a two-year survival period, and all removal work from the paved cul-de-sac surface; the Conservation Agent states he visited the site and believes the trees are dead. Resident name redacted (a trustee presented for the association); the unrelated agenda item sharing the page is removed.",
+      "notes": "Excerpt of agenda item 6(a), p. 9 of the official 7/28/2026 minutes (beverlyma.gov Agenda Center _07282026-2852): the HOA's RDA to remove nine dead pine trees on the common parcel is approved as a Negative 3 Determination of Applicability with conditions, 4-0 — nine replacement trees, species to be worked out with Commission staff (the minutes' sentence 'These are all white pines' does not say whether it means the dead trees or the replacements), photo documentation at the end of a two-year survival period, and all removal work from the paved cul-de-sac surface; the Conservation Agent states he visited the site and believes the trees are dead. Resident name redacted (a trustee presented for the association); the unrelated agenda item sharing the page is removed.",
       "has_text": true
     }
   ]

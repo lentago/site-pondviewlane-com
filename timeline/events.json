@@ -253,7 +253,7 @@
     "e": "steady",
     "cat": "people",
     "t": "The fifth seat is filled — but not on the record",
-    "x": "A successor trustee is appointed in 2022 to fill the seat left by the 2021 resignation, but no appointment instrument is recorded at the Registry. The last recorded appointment is from December 2019, so the recorded chain of board changes ends with the November 2021 resignation — the public record currently documents four of the five sitting trustees.",
+    "x": "A successor trustee is appointed in 2022 to fill the seat left by the 2021 resignation, but no appointment instrument is recorded at the Registry. The last recorded appointment is from December 2019, so at this point the recorded chain documents four of the five seats.",
     "refs": [
       {
         "t": "last recorded appointment (2019)",
@@ -267,11 +267,15 @@
     "e": "steady",
     "cat": "fin",
     "t": "Common-parcel assessment goes to $0",
-    "x": "Beverly's assessed value of the 5-acre common parcel (100 Pond View Lane) drops from $75,600 to $0 beginning FY2023 and holds through FY2026 — the association's annual real-estate tax on the open space ends. The assessor database does not state the mechanism of the change.",
+    "x": "Beverly's assessed value of the 5-acre common parcel (100 Pond View Lane) drops from $75,600 to $0 beginning FY2023 and holds through FY2027 — the association's annual real-estate tax bill on the open space ends. The assessor's comment on the parcel: \"The value is assessed to each of the 16 homeowners on Pond View Ln. Each owns 6.25 percent interest.\"",
     "refs": [
       {
         "t": "assessment history",
         "d": "plans/assessor-history-100-pond-view"
+      },
+      {
+        "t": "assessor's comment",
+        "d": "plans/assessor-comment-100-pond-view"
       },
       {
         "t": "FY2026 card",
@@ -337,7 +341,7 @@
     "e": "treeq",
     "cat": "storm",
     "t": "Nine-pine removal approved — Negative 3 with conditions",
-    "x": "The association's Request for Determination of Applicability to remove nine dead pine trees on the common parcel (100 Pond View Lane) is heard and approved: a Negative 3 Determination of Applicability with conditions, on a 4-0 roll call. A trustee presents for the association; the Conservation Agent states he visited the site and believes the trees are dead. Conditions: nine replacement trees — all white pines, species to be finalized with Commission staff — photo documentation at the end of a two-year survival period, and all removal work from the paved surface of the cul-de-sac.",
+    "x": "A Request for Determination of Applicability to remove nine dead pine trees on the common parcel (100 Pond View Lane) is heard and approved: a Negative 3 Determination of Applicability with conditions, on a 4-0 roll call. A trustee presents for the association; the Conservation Agent states he visited the site and believes the trees are dead. Conditions: nine replacement trees, species to be worked out with Commission staff, and photo documentation at the end of a two-year survival period. All removal work is to be done from the paved surface of the cul-de-sac.",
     "refs": [
       {
         "t": "minutes excerpt",
@@ -350,6 +354,20 @@
       {
         "t": "City minutes 7/28/2026",
         "u": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_07282026-2852"
+      }
+    ]
+  },
+  {
+    "d": "2026-08-18",
+    "dl": "Aug 18, 2026",
+    "e": "steady",
+    "cat": "people",
+    "t": "Trustee resignation recorded",
+    "x": "A trustee's resignation is recorded at the Registry (Bk 43577 Pg 167). With no appointment recorded since December 2019, the recorded chain now documents three sitting trustees — exactly the trust's quorum.",
+    "refs": [
+      {
+        "t": "Registry of Deeds (search Bk 43577 Pg 167)",
+        "u": "https://salemdeeds.com/"
       }
     ]
   }
