@@ -98,6 +98,20 @@
     ]
   },
   {
+    "d": "2017-12-18",
+    "dl": "Dec 18, 2017",
+    "e": "dev",
+    "cat": "gov",
+    "t": "Pond View Lane accepted as a public way",
+    "x": "The City Council adopts Order #505, 9-0 — an Order of Taking giving the City a permanent easement over Pond View Lane as a public way. The order excludes the street lights, site specific drainage outfalls, and bio-filtration tree pits \"that are the responsibility of Store Master Funding XI, LLC and successors in title for 234 Essex Street.\"",
+    "refs": [
+      {
+        "t": "City Council minutes, 12/18/2017",
+        "u": "https://lfserver.beverlyma.gov/WebLink/DocView.aspx?id=9318&dbid=0&repo=BPL"
+      }
+    ]
+  },
+  {
     "d": "2018-01-03",
     "dl": "Jan 3, 2018",
     "e": "takeover",
@@ -253,7 +267,7 @@
     "e": "steady",
     "cat": "people",
     "t": "The fifth seat is filled — but not on the record",
-    "x": "A successor trustee is appointed in 2022 to fill the seat left by the 2021 resignation, but no appointment instrument is recorded at the Registry. The last recorded appointment is from December 2019, so the recorded chain of board changes ends with the November 2021 resignation — the public record currently documents four of the five sitting trustees.",
+    "x": "A successor trustee is appointed in 2022 to fill the seat left by the 2021 resignation, but no appointment instrument is recorded at the Registry. The last recorded appointment is from December 2019, so at this point the recorded chain documents four of the five seats.",
     "refs": [
       {
         "t": "last recorded appointment (2019)",
@@ -267,7 +281,7 @@
     "e": "steady",
     "cat": "fin",
     "t": "Common-parcel assessment goes to $0",
-    "x": "Beverly's assessed value of the 5-acre common parcel (100 Pond View Lane) drops from $75,600 to $0 beginning FY2023 and holds through FY2026 — the association's annual real-estate tax on the open space ends. The assessor database does not state the mechanism of the change.",
+    "x": "Beverly's assessed value of the 5-acre common parcel (100 Pond View Lane) drops from $75,600 to $0 beginning FY2023 and holds through FY2027 — the association's annual real-estate tax bill on the open space ends. The assessor's comment on the parcel says its value is instead assessed to each of the 16 homes, at 6.25 percent apiece.",
     "refs": [
       {
         "t": "assessment history",
@@ -337,7 +351,7 @@
     "e": "treeq",
     "cat": "storm",
     "t": "Nine-pine removal approved — Negative 3 with conditions",
-    "x": "The association's Request for Determination of Applicability to remove nine dead pine trees on the common parcel (100 Pond View Lane) is heard and approved: a Negative 3 Determination of Applicability with conditions, on a 4-0 roll call. A trustee presents for the association; the Conservation Agent states he visited the site and believes the trees are dead. Conditions: nine replacement trees — all white pines, species to be finalized with Commission staff — photo documentation at the end of a two-year survival period, and all removal work from the paved surface of the cul-de-sac.",
+    "x": "A Request for Determination of Applicability to remove nine dead pine trees on the common parcel (100 Pond View Lane) is heard and approved: a Negative 3 Determination of Applicability with conditions, on a 4-0 roll call. A trustee presents for the association; the Conservation Agent states he visited the site and believes the trees are dead. Conditions in the signed determination, issued the next day: nine native replacement trees approved by the Conservation Agent, surviving two growing seasons with photo documentation at the end of the second, and heavy equipment operated only from paved surfaces.",
     "refs": [
       {
         "t": "minutes excerpt",
@@ -350,6 +364,20 @@
       {
         "t": "City minutes 7/28/2026",
         "u": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_07282026-2852"
+      }
+    ]
+  },
+  {
+    "d": "2026-08-18",
+    "dl": "Aug 18, 2026",
+    "e": "steady",
+    "cat": "people",
+    "t": "Trustee resignation recorded",
+    "x": "A trustee's resignation is recorded at the Registry (Bk 43577 Pg 167). With no appointment recorded since December 2019, the recorded chain now documents three sitting trustees — exactly the trust's quorum.",
+    "refs": [
+      {
+        "t": "Registry, Bk 43577 Pg 167",
+        "u": "https://salemdeeds.com/MASEARCHES/rec-bp-doc-disp-pg/43577/167"
       }
     ]
   }

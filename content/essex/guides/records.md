@@ -108,8 +108,8 @@ whatever width your window happens to be, and the comparison shames me.
 ## Part the Fourth: The Trustee Paper Trail
 
 Because board changes only take effect when recorded, the registry holds
-the governance history — stamped registry images of every recorded
-instrument are in the library's **Trustee Instruments** section:
+the governance history — stamped registry images of the instruments
+recorded through 2021 are in the library's **Trustee Instruments** section:
 
 | Instrument | Book / Page | Recorded |
 |---|---|---|
@@ -121,6 +121,7 @@ instrument are in the library's **Trustee Instruments** section:
 | Trustee resignation | 37933 / 005 | 10/15/2019 |
 | Successor-trustee appointment | 38092 / 423 | 12/6/2019 |
 | Trustee resignation | 40504 / 495 | 11/19/2021 |
+| Trustee resignation ([at the Registry](https://salemdeeds.com/MASEARCHES/rec-bp-doc-disp-pg/43577/167)) | 43577 / 167 | 8/18/2026 |
 
 ## Part the Fifth: The Lot ↔ Street-Number Crosswalk
 
@@ -152,9 +153,10 @@ any deed, plan, or Order:
 The City's assessor card for the common parcel is
 [in the library](/library/plans/assessor-card-100-pond-view/), along with
 the [FY2026 card](/library/plans/assessor-card-100-pond-view-fy2026/)
-(current assessment: $0, as preserved open space) and the parcel's full
+(assessed at $0, its value assessed to the sixteen homes instead) and the parcel's full
 [assessment history](/library/plans/assessor-history-100-pond-view/) —
-valued at $75,600 through FY2022, $0 every year since FY2023. All three are
+valued at $75,600 through FY2022, $0 every year since FY2023
+([still $0 for FY2027](https://beverly.patriotproperties.com/g_previous.asp?AccountNumber=12074&Card=1)). All three are
 captures of the City's living record, which you may read at its own desk:
 [Patriot Properties, account 12074](https://beverly.patriotproperties.com/summary.asp?AccountNumber=12074).
 

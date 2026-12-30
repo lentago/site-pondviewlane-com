@@ -119,8 +119,8 @@ Order lists as containing resource areas.
 In the summer of 2026 all three layers ran end-to-end on the common parcel
 itself, and the public record shows each one clearing in order.
 
-The association filed a **Request for Determination of Applicability** to
-remove **nine pine trees** at 100 Pond View Lane, heard by the Conservation
+A **Request for Determination of Applicability** was filed to remove **nine
+pine trees** at 100 Pond View Lane, heard by the Conservation
 Commission on **July 28, 2026**
 ([the agenda, item 6(a)](/library/regulatory/concom-agenda-2026-07-28/)).
 Per the [minutes of the hearing](/library/regulatory/concom-minutes-2026-07-28-excerpt/):
@@ -139,12 +139,16 @@ Per the [minutes of the hearing](/library/regulatory/concom-minutes-2026-07-28-e
    work sits in the Commission's reviewed band but, as described — all
    removal work staged **from the paved surface of the cul-de-sac** — will
    not alter the protected areas themselves, so no full Notice of Intent is
-   required. The conditions carry the substance: **nine replacement trees,
-   all white pines**, the species to be finalized with Commission staff, and
-   **photo documentation submitted at the end of a two-year survival
-   period**.
-3. **The decision was the association's act.** The applicant of record is
-   the association and its board presented the request — common-land removal
+   required. The conditions carry the substance: **nine native replacement trees**,
+   approved by the Conservation Agent, which must **survive two growing
+   seasons**, with **photo documentation sent to the Agent at the end of the
+   second**. (That is the wording of the signed determination, issued July 29,
+   2026 and held in the [Conservation Commission's](https://www.beverlyma.gov/410/Conservation-Commission)
+   file; the hearing minutes summarize it as a two-year survival period.)
+3. **The decision was the association's act.** The City's agenda lists the
+   request under the association's name, and a trustee presented it. The signed
+   determination names an individual owner as the applicant and the association
+   as the owner of the land — common-land removal
    done as the covenant contemplates it, not by an owner with a saw.
 
 The condition is the part worth remembering after the stumps are gone: under
